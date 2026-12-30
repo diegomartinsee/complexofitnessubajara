@@ -157,15 +157,6 @@ const Services = () => {
           ))}
         </div>
 
-        {/* Video Dialog Modal */}
-        <InstagramVideoModal
-          isOpen={!!activeVideo}
-          onClose={() => setActiveVideo(null)}
-          title={`Vídeo ${activeVideo?.title || ""}`}
-          videoUrl={activeVideo?.url || ""}
-          embedUrl={activeVideo?.embedUrl || ""}
-        />
-
         {/* Additional Services */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16">
           {[
